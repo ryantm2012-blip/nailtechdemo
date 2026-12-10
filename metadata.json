@@ -1,0 +1,6 @@
+{
+  "name": "ROSÉ SUGARCOAT STUDIO",
+  "description": "Luxury nail art boutique showcasing bespoke manicure services, editorial nail collections in ZAR, and effortless appointment enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
